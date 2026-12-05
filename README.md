@@ -1,6 +1,6 @@
 # MyPortfolio — Jaime Emmanuelle Grafil
 
-Static portfolio website based on the public Wix page structure supplied by the owner.
+Static portfolio 
 
 ## Files
 - `index.html` — home, My Learning Journey, My Works, My Goals, Contact
@@ -16,6 +16,3 @@ The Projects section retrieves up to 100 public, non-fork repositories from GitH
 
 ## Deploy
 Upload the contents of this folder to a static host such as GitHub Pages, Netlify, or cPanel. `index.html` is the entry point.
-
-## Personalize before publishing
-The Wix page's visual assets and detailed section text were not fully extractable from the public page inspection. Update the learning milestones and goal copy in `index.html`, and add original photos/video assets if you want a closer visual match.
